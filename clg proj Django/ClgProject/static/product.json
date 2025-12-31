@@ -1,0 +1,304 @@
+[
+     {
+        "id": 1,
+        "name": "Kachori",
+        "price": 20,
+        "image": "imgaes/kachori.png"
+    },
+     {
+        "id": 2,
+        "name": "Samosa",
+        "price": 20,
+        "image": "imgaes/samosa.png"
+    },
+     {
+        "id": 3,
+        "name": "Poha",
+        "price": 20,
+        "image": "imgaes/poha.png"
+    },
+     {
+        "id": 4,
+        "name": "Chole",
+        "price": 30,
+        "image": "imgaes/chole.png"
+    },
+     {
+        "id": 5,
+        "name": "French-Fries",
+        "price": 70,
+        "image": "imgaes/french-fries.png"
+    },
+     {
+        "id": 6,
+        "name": "Momos",
+        "price": 60,
+        "image": "imgaes/momos (2).png"
+    },
+    {
+        "id": 7,
+        "name": "Manchurian",
+        "price": 70,
+        "image": "imgaes/manchurian.png"
+    },
+    {
+        "id": 8,
+        "name": "Noodles",
+        "price": 60,
+        "image": "imgaes/noodles.png"
+    },
+     {
+        "id": 9,
+        "name": "Aalu paratha",
+        "price": 30,
+        "image": "imgaes/aalu paratha.png"
+    },
+    {
+        "id": 10,
+        "name": "Pav Bhaji",
+        "price": 80,
+        "image": "imgaes/pavbhaji.png"
+    },
+    {
+        "id": 11,
+        "name": "Idli Sambar",
+        "price": 50,
+        "image": "imgaes/idlisambhar.png"
+    },
+     {
+        "id":12,
+        "name": "Khanmand",
+        "price": 50,
+        "image": "imgaes/khamand.png"
+    },
+   
+     {
+        "id": 13,
+        "name": "Sandwich",
+        "price": 60,
+        "image": "imgaes/sandwich (2).png"
+    },
+     {
+        "id": 14,
+        "name": "Burger",
+        "price": 80,
+        "image": "imgaes/burger (2).png"
+    },
+     {
+        "id": 15,
+        "name": "Pizza",
+        "price": 100,
+        "image": "imgaes/pizza2.png"
+    },
+     {
+        "id": 16,
+        "name": "Spring Roll",
+        "price": 50,
+        "image": "imgaes/spring roll (2).png"
+    },
+    
+   
+
+     {
+        "id":17 ,
+        "name": "Dal Bati",
+        "price": 80,
+        "image": "imgaes/Dal Bati.png"
+    },
+    {
+        "id":18 ,
+        "name": "Dal Chawal",
+        "price": 50,
+        "image": "imgaes/dal chawal.png"
+    },
+    {
+        "id": 19,
+        "name": "Bhindi",
+        "price": 70,
+        "image": "imgaes/Bhindi.png"
+    },
+    {
+        "id": 20,
+        "name": "Baingan",
+        "price": 70,
+        "image": "imgaes/Began.png"
+    },
+   
+    {
+        "id":21,
+        "name": "Khichdi",
+        "price": 60,
+        "image": "imgaes/Khicdi.png"
+    },
+        {
+        "id": 22,
+        "name": "Dosa",
+        "price": 70,
+        "image": "imgaes/dhosa.png"
+    },
+    {
+        "id": 23,
+        "name": "Pulao",
+        "price": 70,
+        "image": "imgaes/Pullav.png"
+    },
+     {
+        "id": 24,
+        "name": "Sabji puri",
+        "price": 70,
+        "image": "imgaes/sabjipuri.png"
+    },
+    {
+     "id": 25,
+        "name": "Gulab Jamun",
+        "price": 150,
+        "image": "imgaes/gulabjamun.png"
+    },
+   {
+     "id":26 ,
+        "name": "Rasgulla",
+        "price": 150,
+        "image": "imgaes/rasgulla.png"
+    },
+   {
+     "id": 27,
+        "name": "MotiChur laddu",
+        "price": 200,
+        "image": "imgaes/motichur .png"
+    },
+   {
+     "id":28 ,
+        "name": "Jalebi",
+        "price": 100,
+        "image": "imgaes/jalebi.png"
+    },
+    {
+     "id":29 ,
+        "name": "Sonpapdi",
+        "price": 60,
+        "image": "imgaes/sonpadi.png"
+    },
+   {
+     "id":30 ,
+        "name": "Gajak",
+        "price": 100,
+        "image": "imgaes/gajak.png"
+    },
+   {
+     "id":31 ,
+        "name": "Kajju Katli",
+        "price": 250,
+        "image": "imgaes/kajju.png"
+    },
+     {
+     "id":32 ,
+        "name": "Khopra Barfi",
+        "price": 200,
+        "image": "imgaes/khopra.png"
+    },
+      {
+     "id":33 ,
+        "name": "Kheer",
+        "price": 50,
+        "image": "imgaes/khir.png"
+    },
+      {
+     "id":34 ,
+        "name": "Shrikhand",
+        "price": 150,
+        "image": "imgaes/shrikhand.png"
+    },
+     
+      {
+     "id":35 ,
+        "name": "Lassi",
+        "price": 30,
+        "image": "imgaes/lasi.png"
+    },
+      {
+     "id":36 ,
+        "name": "Aam Ras",
+        "price": 30,
+        "image": "imgaes/aamras.png"
+    },
+      {
+     "id":37 ,
+        "name": "Ice-cream",
+        "price":30 ,
+        "image": "imgaes/icecream.png"
+    },
+     {
+     "id":38,
+        "name": "Badam Shake",
+        "price": 30,
+        "image": "imgaes/badamsek.png"
+    },
+{
+     "id":39 ,
+        "name": "Matka Kulfi",
+        "price": 30,
+        "image": "imgaes/matkka.png"
+    },
+{
+     "id":40 ,
+        "name": "Choco Bar",
+        "price": 20,
+        "image": "imgaes/choco.png"
+    },
+
+
+     {
+     "id":41 ,
+        "name": "Maaza",
+        "price": 50,
+        "image": "imgaes/maaza.png"
+    },
+   
+    {
+     "id":42 ,
+        "name": "Sprite",
+        "price": 50,
+        "image": "imgaes/sprite.png"
+    },
+   
+    {
+     "id":43 ,
+        "name": "Coco Cola",
+        "price": 50,
+        "image": "imgaes/coco.png"
+    },
+   
+    {
+     "id":44 ,
+        "name": "Limca",
+        "price": 50,
+        "image": "imgaes/limca.png"
+    },
+   
+    {
+     "id":45 ,
+        "name": "Fizz",
+        "price": 50,
+        "image": "imgaes/fizz.png"
+    },
+   
+    {
+     "id":46,
+        "name": "String",
+        "price": 50,
+        "image": "imgaes/string.png"
+    },
+    {
+     "id":47 ,
+        "name": "Jeru",
+        "price": 50,
+        "image": "imgaes/jeru.png"
+    }, {
+     "id":48 ,
+        "name": "Fanta",
+        "price": 50,
+        "image": "imgaes/fanta.png"
+    }
+   
+   
+]

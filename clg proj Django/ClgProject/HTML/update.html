@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Update</title>
+</head>
+<style>
+    :root {
+        --lead: #212121;
+        --gold-finger: #F2BD12;
+        --eye-ball: #FFFdF7;
+        --hint-yellow: #FCF1CC;
+        --pure-white: #FFF;
+    }
+
+    body {
+        font-family: Arial, sans-serif;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+        margin: 0;
+        background:var(--eye-ball);
+    }
+
+    .container {
+        background:var(--pure-white);
+        padding: 40px;
+        border-radius: 12px;
+        width: 350px;
+        box-shadow: 0 0 15px rgba(33,33,33, 0.2);
+        text-align: center;
+    }
+
+    h2 {
+        font-size: 28px;
+        margin-bottom: 10px;
+        color: var(--lead);
+    }
+
+    h3 {
+        font-size: 20px;
+        margin-bottom: 25px;
+        color: var(--lead);
+    }
+
+    .form-group {
+        margin: 18px 0;
+        text-align: left;
+    }
+
+    label {
+        font-size: 18px;
+        font-weight: bold;
+        color: var(--lead);
+    }
+
+    input {
+        width: 100%;
+        padding: 12px;
+        margin-top: 6px;
+        font-size: 16px;
+        border: 2px solid var(--hint-yellow);
+        background: var(--eye-ball);
+    }
+
+    button {
+        width:100%;
+        padding: 12px 20px;
+        font-size: 18px;
+        margin-top:20px;
+        border: none;
+        border-radius: 6px;
+        background: var(--gold-finger);
+        color: var(--lead);
+        font-weight: bold;
+        cursor: pointer;
+    }
+    button:hover{
+        background: #e1ab0f;
+    }
+
+    a {
+        font-size: 16px;
+        color: var(--gold-finger);
+        font-weight: bold;
+        text-decoration: none;
+    }
+    a:hover{
+        text-decoration: underline;
+    }
+</style>
+<body>    
+    <!-- <h2>Update User</h2> -->
+    <form method="post">
+        {% csrf_token %}
+        <table>
+            <tr>
+                <td><label>User Name:</label></td>
+                <td><input type="text" name="user_name" value="{{user.user_name}}" /></td>
+            </tr>
+
+            <tr>
+                <td><label>User Email:</label></td>
+                <td><input type="text" name="user_email" value="{{user.user_email}}" /></td>
+            </tr>
+
+
+
+            <tr>
+                <td></td>
+                <td>
+                    <button type="submit">Update</button>
+                </td>
+            </tr>
+        </table>
+    </form>
+
+
+</body>
+
+</html>

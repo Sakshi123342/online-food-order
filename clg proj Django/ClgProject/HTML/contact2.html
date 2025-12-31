@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us - Foodie</title>
+  <style>
+    :root {
+      --lead: #212121;
+      --gold-finger: #F2BD12;
+      --eye-ball: #FFFdF7;
+      --hint-yellow: #FCF1CC;
+      --pure-white: #FFF;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background-color: var(--eye-ball);
+      color: var(--lead);
+      margin: 0;
+      padding: 0;
+    }
+
+    .container {
+      max-width: 900px;
+      margin: 40px auto;
+      background: var(--pure-white);
+      padding: 30px;
+      border-radius: 8px;
+      box-shadow: 0 0 10px rgba(33,33,33,0.2);
+    }
+
+    h2 {
+      text-align: center;
+      color: var(--gold-finger);
+      margin-bottom: 20px;
+    }
+
+    .section {
+      margin-bottom: 25px;
+      padding: 15px;
+      background: var(--hint-yellow);
+      border-radius: 6px;
+    }
+
+    .section h3 {
+      color: var(--lead);
+      margin-bottom: 10px;
+    }
+
+    .section p {
+      color: var(--lead);
+      margin-bottom: 10px;
+    }
+
+    form input, form textarea, form button {
+      width: 100%;
+      padding: 10px;
+      margin: 8px 0;
+      border: 1px solid var(--lead);
+      border-radius: 4px;
+      font-size: 14px;
+    }
+
+    form button {
+      background: var(--gold-finger);
+      color: var(--pure-white);
+      border: none;
+      cursor: pointer;
+      font-weight: bold;
+    }
+
+    form button:hover {
+      background: var(--lead);
+      color: var(--gold-finger);
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+<div class="section">
+    <h3>Contact Us</h3>
+    <p>1234567890</p>
+</div>
+    <div class="section">
+      <h3>Account</h3>
+      <p>patelram1@gamil.com</p>
+      <!-- <p>Manage your profile, reset password, or update preferences easily.</p> -->
+    </div>
+
+    <div class="section">
+      <h3>Support</h3>
+      <p>Need help with orders or delivery? Our support team is available 24/7.</p>
+    </div>
+
+    <div class="section">
+      <h3>Feedback</h3>
+      <p>We value your feedback! Share your thoughts to help us improve.</p>
+    </div>
+
+    <div class="section">
+      <h3>Contact Form</h3>
+      <form>
+        <input type="text" placeholder="Your Name" required>
+        <input type="email" placeholder="Your Email" required>
+        <textarea rows="5" placeholder="Your Message"></textarea>
+        <button type="submit">Send Message</button>
+      </form>
+    </div>
+  </div>
+</body>
+</html>

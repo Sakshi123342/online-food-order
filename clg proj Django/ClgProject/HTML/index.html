@@ -1,0 +1,167 @@
+<!-- change style.css,img src,script src -->
+{% load static %}
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Foodlie website</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css" />
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+
+</head>
+
+<body>
+    <!--HEADER PART-->
+    <header>
+        <nav class="navbar flex between wrapper">
+
+            <a href="{% url 'foodie' %}" class="logo">Foodie.</a>
+            <!--desktop-menu-->
+            <ul class="navlist flex gap-3">
+
+                <li>
+                    <a href="{% url 'index' %}">Home</a>
+                </li>
+                <li>
+                    <a href="{% url 'menu' %}">Menu</a>
+                </li>
+                <li>
+                    <a href="{% url 'services' %}">Services</a>
+                </li>
+                <li>
+                    <a href="{% url 'aboutus' %}">About Us</a>
+                </li>
+                <li>
+                    <a href="{% url 'contact' %}">Contact</a>
+                </li>
+            </ul>
+            <!--mobile-menu-->
+            <!--<ul class="mobile-menu">
+
+            <li>
+                <a href="#">Home</a>
+            </li>
+            <li>
+                <a href="#">Menu</a>
+            </li>
+            <li>
+                <a href="#">Services</a>
+            </li>
+            <li>
+                <a href="#">About Us</a>
+            </li>
+            <li>
+                <a href="#">Contact</a>
+            </li>
+        </ul>-->
+            <div class="desktop-action flex gap-2">
+                <a href="#" class="cart-icon">
+                    <i class="fa-solid fa-bag-shopping"></i>
+                    <span class="cart-value">0</span>
+                </a>
+
+                <!-- <a href="{% url 'signup' %}" class="btn">
+                    Sign up -->
+
+                <!-- {% if not user.is_authenticated %} -->
+
+                <!-- <a href="{% url 'login' %}" class="btn">
+            login
+
+                        {% else %}
+                        <h2>{{request.user}}</h2>
+                        {% endif %}
+
+
+                        <a href="{% url 'logout' %}" class="btn">
+                            logout
+                            &nbsp;
+ -->
+                {% if not user.is_authenticated %}
+                <a href="{% url 'login' %}" class="btn">login</a>
+
+                {% else %}
+                <h2>{{request.user}}</h2>
+                <a href="{% url 'logout' %}" onclick="isSign()" class="btn"> logout
+
+
+
+
+                    <i class="fa-solid fa-arrow-right-from-bracket"></i>
+
+                </a>
+                {% endif %}
+
+                <!-- <a href="#" class="hamburger">
+                            <i class="fa-solid fa-bars"></i>
+                        </a> -->
+            </div>
+
+        </nav>
+    </header>
+
+
+
+    <!--SECTION PART-->
+    <main>
+        <section>
+            <div class="hero-section flex wrapper gap-4">
+                <div class="content">
+                    <h1>
+                        Enjoy your Delicious
+                        <span>Food</span>
+                    </h1>
+                    <p class="para">
+                        We will fill your tummy with delicious<br>
+                        food with fast delivery.
+                    </p>
+
+                    <div class="flex gap-2">
+                        <a href="{% url 'menu' %}" class="btn">Order now</a>
+                        <!-- <a href="#" class="social-icon">
+                            <i class="fa-brands fa-facebook"></i>
+                        </a>
+                        <a href="#" class="social-icon">
+                            <i class="fa-brands fa-x-twitter"></i>
+                        </a>
+                        <a href="#" class="social-icon">
+                            <i class="fa-brands fa-instagram"></i>
+                        </a>
+                        <a href="#" class="social-icon">
+                            <i class="fa-brands fa-google-plus-g"></i>
+                        </a> -->
+                    </div>
+                </div>
+                <div class="image-container">
+                    <img src="{% static './imgaes/delivery-boy.png'%}">
+                </div>
+            </div>
+        </section>
+
+
+
+        <!------------------------------------------------------------->
+
+        <!------------------------------------------------------------->
+
+
+        <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+        <script src="{% static 'js/main.js'%}"></script>
+         <script>
+        function isSign(){
+            const isSign=true;
+            console.log("logout")
+            localStorage.setItem("issign",isSign);
+        }
+    </script>
+</body>
+
+
+</html>
+

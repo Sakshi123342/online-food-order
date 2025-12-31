@@ -1,0 +1,124 @@
+{% load static %}
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Foodlie website</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css" />
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+
+</head>
+
+<body>
+    <header>
+        <nav class="navbar flex between wrapper">
+            <a href="{% url 'foodie' %}" class="logo">Foodie.</a>
+            <!--desktop-menu-->
+            <ul class="navlist flex gap-3">
+
+                <li>
+                    <a href="{% url 'index' %}">Home</a>
+                </li>
+                <li>
+                    <a href="{% url 'menu' %}">Menu</a>
+                </li>
+                <li>
+                    <a href="{% url 'services' %}">Services</a>
+                </li>
+                <li>
+                    <a href="{% url 'aboutus' %}">About Us</a>
+                </li>
+                <li>
+                    <a href="{% url 'contact' %}">Contact</a>
+                </li>
+            </ul>
+            <!--mobile-menu-->
+            <!--<ul class="mobile-menu">
+
+            <li>
+                <a href="#">Home</a>
+            </li>
+            <li>
+                <a href="#">Menu</a>
+            </li>
+            <li>
+                <a href="#">Services</a>
+            </li>
+            <li>
+                <a href="#">About Us</a>
+            </li>
+            <li>
+                <a href="#">Contact</a>
+            </li>
+        </ul>-->
+            <div class="desktop-action flex gap-2">
+                <a href="#" class="cart-icon">
+                    <i class="fa-solid fa-bag-shopping"></i>
+                    <span class="cart-value">0</span>
+                </a>
+
+                {% if not user.is_authenticated %}
+                <a href="{% url 'login' %}" class="btn">login</a>
+
+                {% else %}
+                <h2>{{request.user}}</h2>
+                <a href="{% url 'logout' %}" class="btn"> logout
+
+
+
+
+                    <i class="fa-solid fa-arrow-right-from-bracket"></i>
+
+                </a>
+                {% endif %}
+            </div>
+
+        </nav>
+    </header>
+
+    <section>
+        <div class="wrapper p-top">
+            <div class="text-center">
+                <h5>Our services</h5>
+                <h2>How does it work?</h2>
+            </div>
+            <div class="flex text-center mt-4 gap-4">
+                <div class="service-card">
+                    <div class="images container">
+                        <img src="{% static './imgaes/easy-to-order.png'%}">
+                    </div>
+                    <a href="{% url 'menu' %}" ><h3>Easy-to-Order</h3></a>
+                    <!-- <h3>Easy-to-Order</h3> -->
+                    <p>You only need a few steps in ordering food.</p>
+                </div>
+
+                <div class="Service-card">
+                    <div class="images container">
+                        <img src="{% static './imgaes/fast-delivery.png'%}">
+                    </div>
+                    <h3>Fast Delivery</h3>
+                    <p>Delivery that is always ontime even faster.</p>
+                </div>
+
+                <div class="service-card">
+                    <div class="images container">
+                        <img src="{% static './imgaes/best-quality.png'%}">
+                    </div>
+                    <a href="{% url 'menu' %}"><h3>Best-Quality</h3></a>
+                    <p>Not only fast for in quality is also number one.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+    <script src="{% static 'js/main.js'%}"></script>
+
+</body>
+
+</html>

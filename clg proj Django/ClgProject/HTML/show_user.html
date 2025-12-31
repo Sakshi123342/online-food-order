@@ -1,0 +1,113 @@
+{%load static%}
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registered user</title>
+    
+    <style>
+        :root{
+            --lead:#212121;
+            --gold-finger:#F2BD12;
+            --eye-ball:#FFFDF7;
+            --hint-yellow:#FCF1CC;
+            --pure-white:#FFF;
+        }
+        body{
+            font-family: Arial, sans-serif;
+            background: var(--hint-yellow);
+            padding:20px;
+        }
+        h2{
+            text-align: center;
+            color: var(--lead);
+            font-size: 30px;
+            margin-bottom: 25px;
+        }
+        table{
+            width: 80%;
+            margin: auto;
+            border-collapse:collapse;
+            background: var(--eye-ball);
+            border-radius: 2px solid var(--gold-finger);
+            box-shadow:0 4px 15px rgba(0,0,0,0.1);
+        }
+        th,td{
+            padding: 12px;
+            text-align: center;
+            border:1px solid var(--gold-finger);
+            font-size: 18px;
+        }
+        th{
+            background: var(--gold-finger);
+            color: var(--lead);
+            font-weight: bold;
+            font-size: 20px;
+        }
+        tr:nth-child(even){
+            background-color: var(--pure-white);
+        }
+        tr:nth-child(odd){
+            background-color: var(--eye-ball);
+        }
+      a{
+        text-decoration: none;
+        padding: 6px 12px;
+        border-radius: 6px;
+        font-weight: bold;
+        margin: 0 4px;
+        display: inline-block;
+
+      }
+      a[href*="update"]{
+        background:var(--gold-finger);
+        color: var(--lead);
+        border: 1px solid var(--lead);
+      }
+
+      a[href*="update"]:hover{
+        background:var(--lead);
+        color: var(--pure-white);
+      }
+
+      a[href*="delete"]{
+        background:#d9534f;
+        color: var(--pure-white);
+        border: 1px solid #a94442;
+      }
+      a[href*="delete"]:hover{
+background: #b52b27;
+      }
+    </style>
+</head>
+
+<body>
+    
+    <h2>Registered Users</h2>
+    <table>
+    <tr>
+        <th>Id</th>
+        <th>Username</th>
+        <th>Email</th>
+        <th>Action</th>
+    </tr>
+
+    {% for user in data %}
+    <tr>
+        <td>{{user.id}}</td>
+        <td>{{user.username}}</td>
+        <td>{{user.email}}
+        <td>
+            <a href="/update/{{user.id}}/">Update</a>
+            <a href="/delete/{{user.id}}/">Delete</a>
+
+        </td>
+    </tr>
+    {% endfor %}
+    </table>
+
+</body>
+
+</html>

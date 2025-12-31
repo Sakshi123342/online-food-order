@@ -1,0 +1,218 @@
+{% load static %}
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Foodlie website</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+
+</head>
+
+<body>
+    <header>
+        <nav class="navbar flex between wrapper">
+            <a href="{% url 'foodie' %}" class="logo">Foodie.</a>
+            <!--desktop-menu-->
+            <ul class="navlist flex gap-3">
+
+                <li>
+                    <a href="{% url 'index' %}">Home</a>
+                </li>
+                <li>
+                    <a href="{% url 'menu' %}">Menu</a>
+                </li>
+                <li>
+                    <a href="{% url 'services' %}">Services</a>
+                </li>
+                <li>
+                    <a href="{% url 'aboutus' %}">About Us</a>
+                </li>
+                <li>
+                    <a href="{% url 'contact' %}">Contact</a>
+                </li>
+            </ul>
+
+            <div class="desktop-action flex gap-2">
+                <a href="#" class="cart-icon">
+                    <i class="fa-solid fa-bag-shopping"></i>
+                    <span class="cart-value">0</span>
+                </a>
+                {% if not user.is_authenticated %}
+                <a href="{% url 'login' %}" class="btn">login</a>
+
+                {% else %}
+                <h2>{{request.user}}</h2>
+                <a href="{% url 'logout' %}" class="btn"> logout
+
+
+
+
+                    <i class="fa-solid fa-arrow-right-from-bracket"></i>
+
+                </a>
+                {% endif %}
+
+            </div>
+
+        </nav>
+    </header>
+
+    <section>
+        <h3 style="color:  #F2BD12; text-align: center;margin-top: 100px;">About Us</h3>
+        <p style="color: black; text-align: center;">
+            We make ordering food easy, fast, and reliable.<br>
+            Our platform connects you with the best local restaurants and delivers fresh meals right to your door.<br>
+            With a wide variety of cuisines and quick service, we ensure every bite is delightful.<br>
+            Foodie is here to satisfy your cravings anytime, anywhere.
+        </p>
+        <div class="wrapper p-top flex gap-3">
+            <div class="image-container">
+                <img src="{% static './imgaes/delivery-boy-with-phone.png'%}">
+            </div>
+
+
+            <div class="review-container">
+                <h5>Our reviwes</h5>
+                <h2>What they say?</h2>
+
+
+
+                <div class="swiper mySwiper">
+                    <div class="swiper-wrapper mt-4">
+
+                        <div class="swiper-slide">
+                            <div class="flex gap-2">
+                                <div class="profile">
+                                    <img src="{% static './imgaes/profile1.jpeg'%}">
+                                </div>
+                                <div>
+                                    <h4>Guy Hawkins</h4>
+                                    <div class="mt-half">
+                                        <i class="fa-solid fa-star"></i>
+                                        <i class="fa-solid fa-star"></i>
+                                        <i class="fa-solid fa-star"></i>
+                                        <i class="fa-solid fa-star"></i>
+                                    </div>
+                                </div>
+                            </div>
+
+
+                            <p class="para">Foodie is the best.Besides the many delicious meals ,
+                                the services is also very good,espacially very fast
+                                delivery.I highly recommend Foodie to you. </p>
+
+                        </div>
+                    </div>
+
+
+                    <div class="swiper-slide">
+                        <div class="flex gap-2">
+                            <div class="profile">
+                                <img src="{% static './imgaes/profile2.jpeg'%}">
+                            </div>
+                            <div>
+                                <h4>Sophia Anderson</h4>
+                                <div class="mt-half">
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                </div>
+                            </div>
+                        </div>
+                        <p class="para">Fresh ingredients,creative menu,and warm service
+                            make this spot a hidden gem,perfect for casual dinners
+                            or special nights out.Truly a foodie's paradise! </p>
+                    </div>
+                </div>
+
+                <div class="swiper-slide">
+                    <div class="flex gap-2">
+                        <div class="profile">
+                            <img src="{% static './imgaes/profile3.jpeg'%}">
+                        </div>
+                        <div>
+                            <h4>Olivia Smith</h4>
+                            <div class="mt-half">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="para">Delicious dishes,cozy ambiance,and exceptional service.
+                        A must-visit for food lovers seeking bold flavour and
+                        unforgetable dining experience.Highly recommended,
+                        every bite delights!
+                    </p>
+                </div>
+            </div>
+
+            <!-- <div class="flex between">
+                <a href="#" class="arrow" id="prev">
+                    <i class="fa-solid fa-arrow-left"></i>
+                </a>
+                <a href="#" class="arrow" id="next">
+                    <i class="fa-solid fa-arrow-right"></i>
+                </a>
+            </div> -->
+
+
+        </div>
+    </section>
+
+
+    <!-- 
+    <section>
+        <div class="wrapper p-top">
+            <div class="app-container flex between">
+                <div class="image-container">
+                    <img src="{% static './imgaes/mobile-app.png'%}">
+                </div>
+
+                <div class="content">
+                    <h5>Our Application</h5>
+                    <h2>Simple Way TO <br> Order Your Food</h2>
+                    <p class="para">Discover food wherever and whenever<br>
+                        and get your food delivery quickly.
+                    </p>
+                    <a href="#" class="btn">Get the app</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <div class="wrapper p-top">
+            <div class="text-center">
+                <h5>Our Subscribe</h5>
+                <h2>Subscribe To Our Newsletter</h2>
+                <p class="para m-auto">we recommend you to Subscribe our newspaper,drop your email below to
+                    get
+                    daily
+                    update about us.
+                </p>
+                <label class="input-container flex">
+                    <input type="email" name="email" id="email" placeholder="Enter your email address"
+                        autocomplete="off">
+                    <a href="#" class="btn">Subscribe</a>
+                </label>
+            </div>
+        </div>
+    </section>
+    </main> -->
+
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="{% static 'js/main.js'%}"></script>
+</body>
+
+</html>
